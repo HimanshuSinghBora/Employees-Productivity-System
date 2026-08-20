@@ -1,0 +1,7 @@
+# Local model artifact too large for GitHub
+models/productivity_model.pkl
+
+# Generated files
+__pycache__/
+*.py[cod]
+debug-*.log
